@@ -1,0 +1,18 @@
+src/models/user.model.ts(47,46): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+src/models/user.model.ts(52,9): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+src/models/user.model.ts(54,16): error TS2349: This expression is not callable.
+  Type 'SaveOptions' has no call signatures.
+src/services/auth.service.ts(7,16): error TS2769: No overload matches this call.
+  Overload 1 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: null, options?: (SignOptions & { algorithm: "none"; }) | undefined): string', gave the following error.
+    Argument of type 'string' is not assignable to parameter of type 'null'.
+  Overload 2 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: Buffer<ArrayBufferLike> | Secret | PrivateKeyInput | JsonWebKeyInput, options?: SignOptions | undefined): string', gave the following error.
+    Type 'string | undefined' is not assignable to type 'number | StringValue | undefined'.
+      Type 'string' is not assignable to type 'number | StringValue | undefined'.
+  Overload 3 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: Buffer<ArrayBufferLike> | Secret | PrivateKeyInput | JsonWebKeyInput, callback: SignCallback): void', gave the following error.
+    Object literal may only specify known properties, and 'expiresIn' does not exist in type 'SignCallback'.
+src/services/auth.service.ts(21,29): error TS2345: Argument of type 'ObjectId' is not assignable to parameter of type 'string'.
+src/services/auth.service.ts(22,25): error TS2345: Argument of type 'ObjectId' is not assignable to parameter of type 'string'.
+src/services/auth.service.ts(44,29): error TS2345: Argument of type 'ObjectId' is not assignable to parameter of type 'string'.
+src/services/auth.service.ts(45,25): error TS2345: Argument of type 'ObjectId' is not assignable to parameter of type 'string'.
